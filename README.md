@@ -1,6 +1,6 @@
 # Grave Shift — Tester Builds
 
-Public download page for tester builds of **Grave Shift**.
+Public download page for tester builds of **Grave Shift**. The latest release is Build 1.175.
 
 ## Download
 
